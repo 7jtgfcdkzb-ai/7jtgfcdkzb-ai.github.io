@@ -1,0 +1,151 @@
+            .columns {
+    display: flex;
+    gap: 50px;
+}
+
+.column {
+    flex: 1;
+}
+
+.column h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+   body { 
+    background-color:gray
+   } 
+
+.friendshome-button{
+    display:inline-block;
+    margin-top:50px;
+    padding:15px 40px;
+    background:black;
+    color:darkgray;
+    font-size:28px;
+    font-weight:bold;
+    border-radius:12px;
+    transition:0.2s;
+}
+
+.friendshome-button:hover{
+    background:black;
+    transform:scale(1.05);
+}
+
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+
+
+nav{
+    background:black;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 40px;
+}
+
+.logo{
+    color:gray;
+    font-size:24px;
+    font-weight:bold;
+}
+
+.nav-links{
+    list-style:none;
+    display:flex;
+}
+
+.nav-links li{
+    position:relative;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    padding:15px 20px;
+    display:block;
+}
+
+.nav-links a:hover{
+    background:black;
+}
+
+.dropdown-content{
+    display:none;
+    position:absolute;
+    top:100%;
+    left:0;
+    background:white;
+    min-width:180px;
+    list-style:none;
+    box-shadow:0 4px 8px rgba(0,0,0,.2);
+}
+
+.dropdown-content a{
+    color:black;
+    padding:12px;
+}
+
+.dropdown-content a:hover{
+    background:gray;
+}
+
+.dropdown:hover .dropdown-content{
+    display:block;
+}
+
+.introsub {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+ul {
+    list-style-type: disc;
+    
+    list-style-position:inside;
+    padding:0px;
+}
+
+.friendspage{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    margin-top:50px;
+}
+
+.friendspage h1{
+    font-size:45px;
+    margin-bottom:30px;
+}
+
+.friendbtn{
+    width:300px;
+    text-align:center;
+    display:flex;
+    text-decoration:none;
+    font-size:30px;
+    padding:20px;
+    margin:30px;
+    background:black ;
+    color:gray ;
+    border-radius:12px;
+    transition:.3s;
+}
+
+.friendbtn:hover{
+    background:darkgray;
+    color:black;
+    transform:scale(1.05);
+}
